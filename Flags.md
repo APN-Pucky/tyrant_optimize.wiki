@@ -1,11 +1,14 @@
-#Flags
+# Flags
 
-##Sim
+## Sim
 
 Flag | Info | Example
+---|---|---
 yf| specify your fortresses | 'yf "Phobos Station, Lightning Canon"'
 ef| specify enemy fortresses | 'ef "Phobos Station, Corrosive Spore"'
-##Output
+
+## Output
+
 Flag | Info | Example
 ---|---|---
 +so| shorter tuo score output| '+so'
