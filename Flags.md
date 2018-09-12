@@ -4,7 +4,7 @@ Flag | Info | Example
 ---|---|---
 yf| specify your fortresses | 'yf "Phobos Station, Lightning Cannon"'
 ef| specify enemy fortresses | 'ef "Phobos Station, Corrosive Spore"'
--e/effect| specify global effects | '-e "Devour"'
+-e| specify global effects | '-e "Devour"'
 ye| specify your effects | 'ye "Plasma Burst"'
 ee| specify enemy effects | 'ee "Progenitor Tech"'
 -o| specify path to inventory file | '-o="data\ownedcards2.txt"'
