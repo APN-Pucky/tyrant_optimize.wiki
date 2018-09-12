@@ -12,7 +12,7 @@
 8.   "chmod 755 tuo.osx"
 9.   ./update_xmls.sh
 
-## Update
+## Update on Mac
 In order to get a new updated version you can use:
 
 1.   cd tyrant_optimize
