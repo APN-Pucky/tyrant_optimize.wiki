@@ -1,5 +1,3 @@
-# tyrant_optimize
-
 ## Building on Linux
 
 Prereqs:
