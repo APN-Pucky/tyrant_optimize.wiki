@@ -1,5 +1,3 @@
-# Flags
-
 ## Sim
 
 Flag | Info | Example
