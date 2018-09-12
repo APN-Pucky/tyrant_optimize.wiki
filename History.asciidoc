@@ -1,5 +1,0 @@
-Version 0.0:<br>
-Date:28 Jan 2013<br>
-Coder: voxnav<br>
-
-***
