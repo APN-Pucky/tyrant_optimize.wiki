@@ -1,4 +1,6 @@
-Terminal:
+## Install on Max
+
+### Terminal:
 
 1.   "xcode-select --install"
 2.   "brew install boost"
@@ -10,6 +12,7 @@ Terminal:
 8.   "chmod 755 tuo.osx"
 9.   ./update_xmls.sh
 
+## Update
 In order to get a new updated version you can use:
 
 1.   cd tyrant_optimize
