@@ -1,18 +1,28 @@
+## Execution
+Flag | Info | Example
+---|---|---
+threads| Specify the amount of threads for tuo | 'threads 1' or '-t 4'
+debug| Runs in debug mode |'debug'
++hm| Use harmonic mean | '+hm'
+target| Limit winrate | 'target 98'
+timeout| Stop the sim after _n_ hours (**default**=0)| 'timeout 0.5'
+mis| Only improvements higher than _min-increment-of-score_ will be applied (**default**=0,**float**)| 'mis 0.02'
+cl | Sets the confidence level. This is used in 'climb' to stop simulations early when they are unlikely to yield a better score (**default**=0.99. **float**) | 'cl 0.98'
+
 ## Sim
 
 Flag | Info | Example
 ---|---|---
 effect| specify global effects | 'effect "Devour"' or '-e "Devour"'
-yeffect| specify your fortresses | 'yeffect "Phobos Station, Lightning Cannon"' or 'yf "Phobos Station"'
-eeffect| specify enemy fortresses | 'eeffect "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
-ye| specify your effects | 'ye "Plasma Burst"'
-ee| specify enemy effects | 'ee "Progenitor Tech"'
-target| limit winrate | 'target 98'
--t| specify the amount of threads for tuo | '-t 4'
-vip| specify vip cards | 'vip " HyperSec Hunter, Ymir of the Void"'
-+hm| use harmonic mean | '+hm'
-timeout| stop the sim after _n_ hours | 'timeout 0.5'
--m| specify a faction for a mono deck sim | '-m xeno'
+yeffect| specify your effects | 'yeffect "Plasma Burst"' or 'ye "Plasma Burst"'
+eeffect| specify enemy effects | 'eeffect "Progenitor Tech"' 'ee "Plasma Burst"'
+yfort| specify your fortresses | 'yfort "Phobos Station, Lightning Cannon"' or 'yf "Phobos Station"'
+yfpool| sets the amount of forts to use from yfort (**default**=random,**integer**)| 'yfpool 2'
+efort| specify enemy fortresses | 'efort "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
+efpool| sets the amount of forts to use from efort (**default**=random,**integer**)| 'efpool 2'
+
+
+
 
 ## Order
 Flag | Info | Example
@@ -49,6 +59,7 @@ Flag | Info | Example
 ---|---|---
 freeze| keep the first _n_ cards in exact order | 'freeze 5' or '-F 3'
 -L| limit deck size between two values | '-L 3 7'
+vip| specify vip cards,when a vip card dies the game is considered as lost | 'vip " HyperSec Hunter, Ymir of the Void"'
 
 
 ## Optimization
@@ -78,3 +89,4 @@ Flag | Info | Example
 ---|---|---
 +so| shorter tuo score output| '+so'
 +uc| print an extra list of upgraded cards at the end| '+uc'
++v| prints more output| '+v'
