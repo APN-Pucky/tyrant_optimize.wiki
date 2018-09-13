@@ -23,6 +23,24 @@ vip| specify vip cards | 'vip " HyperSec Hunter, Ymir of the Void"'
 timeout| stop the sim after _n_ hours | 'timeout 0.5'
 -m| specify a faction for a mono deck sim | '-m xeno'
 
+## Optimization
+
+Flag | Info | Example
+---|---|---
+win| goal is winning| 'win'
+defense| goal is winning| 'defense'
+raid| goal is maxing the raid score| 'raid'
+campaign| goal is maxing the amount of survived cards, also sets gamemode to surge| 'campaign'
+brawl| goal is maxing the brawl score, also sets gamemode to surge| 'campaign'
+pvp| equals 'win fight' | 'pvp'
+pvp-defense| equals 'defense surge' | 'pvp-defense'
+
+## Gamemode
+
+Flag | Info | Example
+---|---|---
+fight| you play the first unit (**default**)| 'fight'
+surge| the enemy plays the first unit| 'surge' or '-s'
 
 ## Output
 
