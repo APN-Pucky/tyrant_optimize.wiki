@@ -76,16 +76,16 @@ vip| specify vip cards,when a vip card dies the game is considered as lost | 'vi
 
 Flag | Info | Example
 ---|---|---
-fight| you play the first unit (**default**)| 'fight'
-surge| the enemy plays the first unit| 'surge' or '-s'
-win| goal is winning| 'win'
-defense| goal is winning or stalling| 'defense'
-raid| goal is maxing the raid score| 'raid'
-campaign| goal is maxing the amount of survived cards, also sets gamemode to surge| 'campaign'
-brawl| goal is maxing the brawl score, also sets gamemode to surge| 'brawl'
-brawl-defense| goal is maxing the brawl score, also sets gamemode to fight| 'brawl-defense'
-gw| goal is maxing the gw score, also sets gamemode to surge| 'gw'
-gw-defense| goal is maxing the gw score, also sets gamemode to fight| 'gw-defense'
+fight| You play the first unit (**default**)| 'fight'
+surge| The enemy plays the first unit| 'surge' or '-s'
+win| Goal is winning| 'win'
+defense| Goal is winning or stalling| 'defense'
+raid| Maximize raid score| 'raid'
+campaign| Maximize amount of survived cards, also sets gamemode to surge| 'campaign'
+brawl| Maximize brawl score, also sets gamemode to surge| 'brawl'
+brawl-defense| Minimize enemy brawl score, also sets gamemode to fight| 'brawl-defense'
+gw| Maximize gw score, also sets gamemode to surge| 'gw'
+gw-defense| Minimize enemy gw score, also sets gamemode to fight| 'gw-defense'
 pvp| equals 'win fight' | 'pvp'
 pvp-defense| equals 'defense surge' | 'pvp-defense'
 
