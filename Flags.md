@@ -27,11 +27,11 @@ edom| specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
 Flag | Info | Example
 ---|---|---
 sim | simulates _n_ games (**integer**)| 'sim 1000' 
-climb | optimizes deck with given iterations for simulating (**integer**)| 'climb 1000' 
+reorder |  optimizes deck by reordering with given iterations for simulating (**integer**)| 'reorder 1000' 
+climb | optimizes deck by changing the deck based on ownedcards and funds with given iterations for simulating (**integer**)| 'climb 1000' 
 climbex | optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integet**)| 'climbex 10 1000' 
-climb_forts | simulates _n_ games (**integer**)| 'sim 1000' 
-reorder | simulates _n_ games (**integer**)| 'sim 1000' 
-anneal | simulates _n_ games (**integer**)| 'sim 1000' 
+climb_forts | optimizes forts with given iterations (**integer**)| 'climb_forts 1000' 
+anneal | simulates _n_ games (**integer**)| 'anneal 1000 100 0.001' 
 
 ## Climb Options
 
@@ -113,3 +113,9 @@ Flag | Info | Example
 ---|---|---
 hand| Set the initial hand| 'hand "Hurkol Bloodvessel#9, Virklaw"' or 'enemy:hand "Hurkol Bloodvessel#9, Virklaw"'
 debug| Runs in debug mode |'debug'
+
+## Sources for more info
+
+(TUO)[https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1]
+(OLD TUO) [https://www.kongregate.com/forums/2468-general/topics/618298-sim-tyrant-unleashed-optimizer-neon-genesis]
+(OLDER TUO) [http://www.kongregate.com/forums/2468-general/topics/426677-sim-tyrant-unleashed-optimizer]
