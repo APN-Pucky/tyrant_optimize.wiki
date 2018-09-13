@@ -24,16 +24,19 @@ timeout| stop the sim after _n_ hours | 'timeout 0.5'
 Flag | Info | Example
 ---|---|---
 keep-commander| keeps current commander | 'keep-commander' or '-c'
-dom-| sim all dominions | 'dom-'
-dom+| sim dominions in inventory | 'dom+'
-dom-none| don't sim dominions | 'dom-none'
-
+dom-maxed| sim all maxed dominions | 'dom-maxed' or 'dominion-' or 'dom-'
+dom-owned| sim dominions in inventory | 'dom-owned' or 'dominion+' or 'dom+'
+dom-none| don't sim dominions, but use the dominion from passed deck | 'dom-none'
+factions| specify which factions should be used | 'factions progenitor' or 'mono bloodthirsty' or 'factions imperial factions raider'
+no-factions| specify which factions shouldn't be used. This flag conflicts with factions flag | 'no-factions progenitor' or 'no-mono bloodthirsty' or 'no-factions imperial no-factions raider'
+skill| specify which skill should be used| 'skill jam' or 'skill enfeeble strategy strike'
+no-skill| specify which skill shouldn't be used| 'no-skill jam' or 'no-skill enfeeble no-strategy strike'
 ## Optimization
 
 Flag | Info | Example
 ---|---|---
 win| goal is winning| 'win'
-defense| goal is winning| 'defense'
+defense| goal is winning or stalling| 'defense'
 raid| goal is maxing the raid score| 'raid'
 campaign| goal is maxing the amount of survived cards, also sets gamemode to surge| 'campaign'
 brawl| goal is maxing the brawl score, also sets gamemode to surge| 'brawl'
