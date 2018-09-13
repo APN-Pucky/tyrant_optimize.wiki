@@ -115,7 +115,6 @@ hand| Set the initial hand| 'hand "Hurkol Bloodvessel#9, Virklaw"' or 'enemy:han
 debug| Runs in debug mode |'debug'
 
 ## Sources for more info
-
-(TUO)[https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1]
-(OLD TUO) [https://www.kongregate.com/forums/2468-general/topics/618298-sim-tyrant-unleashed-optimizer-neon-genesis]
-(OLDER TUO) [http://www.kongregate.com/forums/2468-general/topics/426677-sim-tyrant-unleashed-optimizer]
+[TUO](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1)
+[OLD TUO] (https://www.kongregate.com/forums/2468-general/topics/618298-sim-tyrant-unleashed-optimizer-neon-genesis)
+[OLDER TUO] (http://www.kongregate.com/forums/2468-general/topics/426677-sim-tyrant-unleashed-optimizer)
