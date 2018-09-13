@@ -2,7 +2,7 @@
 Flag | Info | Example
 ---|---|---
 threads| Specify the amount of threads for tuo | 'threads 1' or '-t 4'
-debug| Runs in debug mode |'debug'
+seed| sets the seed to use (**default**=time,**integer**)| 'seed 1337'
 +hm| Use harmonic mean | '+hm'
 target| Limit winrate | 'target 98'
 timeout| Stop the sim after _n_ hours (**default**=0)| 'timeout 0.5'
@@ -20,6 +20,8 @@ yfort| specify your fortresses | 'yfort "Phobos Station, Lightning Cannon"' or '
 yfpool| sets the amount of forts to use from yfort (**default**=random,**integer**)| 'yfpool 2'
 efort| specify enemy fortresses | 'efort "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
 efpool| sets the amount of forts to use from efort (**default**=random,**integer**)| 'efpool 2'
+ydom| specify your dominion | 'ydom "Alpha Bombard"' or 'yd "Krellus' Nexus"'
+edom| specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
 
 
 
@@ -62,7 +64,6 @@ freeze| keep the first _n_ cards in exact order | 'freeze 5' or '-F 3'
 vip| specify vip cards,when a vip card dies the game is considered as lost | 'vip " HyperSec Hunter, Ymir of the Void"'
 
 
-## Optimization
 
 
 
@@ -89,4 +90,12 @@ Flag | Info | Example
 ---|---|---
 +so| shorter tuo score output| '+so'
 +uc| print an extra list of upgraded cards at the end| '+uc'
++ci| prints ci| '+v'
 +v| prints more output| '+v'
+
+## Debug
+
+Flag | Info | Example
+---|---|---
+hand| Set the initial hand| 'hand "Hurkol Bloodvessel#9, Virklaw"' or 'enemy:hand "Hurkol Bloodvessel#9, Virklaw"'
+debug| Runs in debug mode |'debug'
