@@ -26,12 +26,12 @@ edom| specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
 ## Operation
 Flag | Info | Example
 ---|---|---
-sim | simulates _n_ games (**integer**)| 'sim 1000' 
-reorder |  optimizes deck by reordering with given iterations for simulating (**integer**)| 'reorder 1000' 
-climb | optimizes deck by changing the deck based on ownedcards and funds with given iterations for simulating (**integer**)| 'climb 1000' 
-climbex | optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integet**)| 'climbex 10 1000' 
-climb_forts | optimizes forts with given iterations (**integer**)| 'climb_forts 1000' 
-anneal | simulates _n_ games (**integer**)| 'anneal 1000 100 0.001' 
+sim | Simulates _n_ games (**integer**)| 'sim 1000' 
+reorder |  Optimizes deck by reordering with given iterations for simulating (**integer**)| 'reorder 1000' 
+climb | Optimizes deck by changing the deck based on ownedcards and funds with given iterations for simulating (**integer**)| 'climb 1000' 
+climbex | Optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integet**)| 'climbex 10 1000' 
+climb_forts | Optimizes forts with given iterations (**integer**)| 'climb_forts 1000' 
+anneal | Takes three parameters iterations, initial temperature and exponetial decrease of temperature. The temperature defines the probability for accepting a worse deck, with lower temperature only better decks are accepted. (**integer**,**integer**,**float**)| 'anneal 1000 100 0.001' 
 
 ## Climb Options
 
@@ -104,7 +104,7 @@ Flag | Info | Example
 ---|---|---
 +so| shorter tuo score output| '+so'
 +uc| print an extra list of upgraded cards at the end| '+uc'
-+ci| prints ci| '+v'
++ci| prints ci| '+ci'
 +v| prints more output| '+v'
 
 ## Debug
