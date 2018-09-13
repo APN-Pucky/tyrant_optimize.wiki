@@ -4,15 +4,15 @@
 
 Flag | Info | Example
 ---|---|---
-effect| specify global effects | 'effect "Devour"' or '-e "Devour"'
-yeffect| specify your effects | 'yeffect "Plasma Burst"' or 'ye "Plasma Burst"'
-eeffect| specify enemy effects | 'eeffect "Progenitor Tech"' 'ee "Plasma Burst"'
-yfort| specify your fortresses | 'yfort "Phobos Station, Lightning Cannon"' or 'yf "Phobos Station"'
-yfpool| sets the amount of forts to use from yfort (**default**=random,**integer**)| 'yfpool 2'
-efort| specify enemy fortresses | 'efort "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
-efpool| sets the amount of forts to use from efort (**default**=random,**integer**)| 'efpool 2'
-ydom| specify your dominion | 'ydom "Alpha Bombard"' or 'yd "Krellus' Nexus"'
-edom| specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
+effect| Specify global effects | 'effect "Devour"' or '-e "Devour"'
+yeffect| Specify your effects | 'yeffect "Plasma Burst"' or 'ye "Plasma Burst"'
+eeffect| Specify enemy effects | 'eeffect "Progenitor Tech"' 'ee "Plasma Burst"'
+yfort| Specify your fortresses | 'yfort "Phobos Station, Lightning Cannon"' or 'yf "Phobos Station"'
+yfpool| Sets the amount of forts to use from yfort (**default**=random,**integer**)| 'yfpool 2'
+efort| Specify enemy fortresses | 'efort "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
+efpool| Sets the amount of forts to use from efort (**default**=random,**integer**)| 'efpool 2'
+ydom| Specify your dominion | 'ydom "Alpha Bombard"' or 'yd "Krellus' Nexus"'
+edom| Specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
 
 ## Operation
 Flag | Info | Example
@@ -28,19 +28,19 @@ anneal | Takes three parameters iterations, initial temperature and exponetial d
 
 Flag | Info | Example
 ---|---|---
-iter-mul | sets the iteration multiplier (**default**=10, **integer**) | 'climb-opts:iter-mul 100' or 'climb-opts:iterations-multiplier 100' 
-open-the-deck | will optimize the deck to revealing the whole enemy deck | 'climb-opts:open-the-deck' or 'climb-opts:otd' 
+iter-mul | Sets the iteration multiplier (**default**=10, **integer**) | 'climb-opts:iter-mul 100' or 'climb-opts:iterations-multiplier 100' 
+open-the-deck | Will optimize the deck to revealing the whole enemy deck | 'climb-opts:open-the-deck' or 'climb-opts:otd' 
 
 
 ## Order
 
 Flag | Info | Example
 ---|---|---
-random| play randomly (**default**)| 'random'
-ordered| play ordered, meaning always playing the furthest to the front card, from 3 card hand | 'ordered' or '-r' or 'enemy:ordered'
-exact-ordered| play in exact order| 'exact-ordered' or 'enemy:exact-ordered'
-flexible| play flexible, meaning always playing the card with best random winrate at current state (estimated by 3 random sims with _flexible-iter_ iterations)| 'flexible' or 'enemy-flexible'
-flexible-iter| set the iteration number for flexible (**default**=20,**integer**)| 'flexible 10'
+random| Play randomly (**default**)| 'random'
+ordered| Play ordered, meaning always playing the furthest to the front card, from 3 card hand | 'ordered' or '-r' or 'enemy:ordered'
+exact-ordered| Play in exact order| 'exact-ordered' or 'enemy:exact-ordered'
+flexible| Play flexible, meaning always playing the card with best random winrate at current state (estimated by 3 random sims with _flexible-iter_ iterations)| 'flexible' or 'enemy-flexible'
+flexible-iter| Set the iteration number for flexible (**default**=20,**integer**)| 'flexible 10'
 
 
 ## Card Selection
