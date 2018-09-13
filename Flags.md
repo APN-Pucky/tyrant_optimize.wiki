@@ -27,10 +27,15 @@ keep-commander| keeps current commander | 'keep-commander' or '-c'
 dom-maxed| sim all maxed dominions | 'dom-maxed' or 'dominion-' or 'dom-'
 dom-owned| sim dominions in inventory | 'dom-owned' or 'dominion+' or 'dom+'
 dom-none| don't sim dominions, but use the dominion from passed deck | 'dom-none'
-factions| specify which factions should be used | 'factions progenitor' or 'mono bloodthirsty' or 'factions imperial factions raider'
+factions/mono| specify which factions should be used | 'factions progenitor' or 'mono bloodthirsty' or 'factions imperial factions raider'
 no-factions| specify which factions shouldn't be used. This flag conflicts with factions flag | 'no-factions progenitor' or 'no-mono bloodthirsty' or 'no-factions imperial no-factions raider'
-skill| specify which skill should be used| 'skill jam' or 'skill enfeeble strategy strike'
+skill/strategy| specify which skill should be used| 'skill jam' or 'skill enfeeble strategy strike'
 no-skill| specify which skill shouldn't be used| 'no-skill jam' or 'no-skill enfeeble no-strategy strike'
+prefered-skill| specify which skill should be used more often when testing for improvments| 'prefered-skill jam' of 'prefered-strategy jam'
+prefered-factor| specify how heavily to prefer (**default**=3,**integer**)| 'prefered-factor 3'
+recent-percent| specify the percentage id-based border of recent cards (**default**=5,**integer**)| 'recent-percent 5'
+
+
 ## Optimization
 
 Flag | Info | Example
