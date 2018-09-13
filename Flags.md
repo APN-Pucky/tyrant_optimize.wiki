@@ -1,13 +1,4 @@
-## Execution
-Flag | Info | Example
----|---|---
-threads| Specify the amount of threads for tuo. Gets set to 1 when _iterations_<10 | 'threads 1' or '-t 4'
-seed| sets the seed to use (**default**=time,**integer**)| 'seed 1337'
-+hm| Use harmonic mean | '+hm'
-target| Limit winrate | 'target 98'
-timeout| Stop the sim after _n_ hours (**default**=0)| 'timeout 0.5'
-mis| Only improvements higher than _min-increment-of-score_ will be applied (**default**=0,**float**)| 'mis 0.02'
-cl | Sets the confidence level. This is used in 'climb' to stop simulations early when they are unlikely to yield a better score (**default**=0.99. **float**) | 'cl 0.98'
+
 
 ## Sim
 
@@ -97,6 +88,18 @@ gw| goal is maxing the gw score, also sets gamemode to surge| 'gw'
 gw-defense| goal is maxing the gw score, also sets gamemode to fight| 'gw-defense'
 pvp| equals 'win fight' | 'pvp'
 pvp-defense| equals 'defense surge' | 'pvp-defense'
+
+
+## Execution
+Flag | Info | Example
+---|---|---
+threads| Specify the amount of threads for tuo. Gets set to 1 when _iterations_<10 | 'threads 1' or '-t 4'
+seed| sets the seed to use (**default**=time,**integer**)| 'seed 1337'
++hm| Use harmonic mean | '+hm'
+target| Limit winrate | 'target 98'
+timeout| Stop the sim after _n_ hours (**default**=0)| 'timeout 0.5'
+mis| Only improvements higher than _min-increment-of-score_ will be applied (**default**=0,**float**)| 'mis 0.02'
+cl | Sets the confidence level. This is used in 'climb' to stop simulations early when they are unlikely to yield a better score (**default**=0.99. **float**) | 'cl 0.98'
 
 ## Output
 
