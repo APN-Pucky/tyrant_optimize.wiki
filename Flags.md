@@ -21,7 +21,7 @@ sim | Simulates _n_ games (**integer**)| 'sim 1000'
 reorder |  Optimizes deck by reordering with given iterations for simulating (**integer**)| 'reorder 1000' 
 climb | Optimizes deck by changing the deck based on ownedcards and funds with given iterations for simulating (**integer**)| 'climb 1000' 
 climbex | Optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integer**)| 'climbex 10 1000' 
-climb_forts | Optimizes forts with given iterations (**integer**)| 'climb_forts 1000' 
+climb_forts | Optimizes forts with given iterations. Checks every combination of _yfpool_ fortresses from _yfort_ to estimate the best fortresses. (**integer**)| 'climb_forts 1000' 
 anneal | Takes three parameters iterations, initial temperature and exponetial decrease of temperature. The temperature defines the probability for accepting a worse deck, with lower temperature only better decks are accepted. (**integer**,**integer**,**float**)| 'anneal 1000 100 0.001' 
 
 ## Climb Options
