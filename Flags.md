@@ -20,7 +20,7 @@ Flag | Info | Example
 sim | Simulates _n_ games (**integer**)| 'sim 1000' 
 reorder |  Optimizes deck by reordering with given iterations for simulating (**integer**)| 'reorder 1000' 
 climb | Optimizes deck by changing the deck based on ownedcards and funds with given iterations for simulating (**integer**)| 'climb 1000' 
-climbex | Optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integet**)| 'climbex 10 1000' 
+climbex | Optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integer**)| 'climbex 10 1000' 
 climb_forts | Optimizes forts with given iterations (**integer**)| 'climb_forts 1000' 
 anneal | Takes three parameters iterations, initial temperature and exponetial decrease of temperature. The temperature defines the probability for accepting a worse deck, with lower temperature only better decks are accepted. (**integer**,**integer**,**float**)| 'anneal 1000 100 0.001' 
 
@@ -59,7 +59,7 @@ factions/mono| specify which factions should be used | 'factions progenitor' or 
 no-factions| specify which factions shouldn't be used. This flag conflicts with factions flag | 'no-factions progenitor' or 'no-mono bloodthirsty' or 'no-factions imperial no-factions raider'
 skill/strategy| specify which skill should be used| 'skill jam' or 'skill enfeeble strategy strike'
 no-skill| specify which skill shouldn't be used| 'no-skill jam' or 'no-skill enfeeble no-strategy strike'
-prefered-skill| specify which skill should be used more often when testing for improvments| 'prefered-skill jam' of 'prefered-strategy jam'
+prefered-skill| specify which skill should be used more often when testing for improvements| 'prefered-skill jam' of 'prefered-strategy jam'
 prefered-factor| specify how heavily to prefer (**default**=3,**integer**)| 'prefered-factor 3'
 recent-percent| specify the percentage id-based border of recent cards (**default**=5,**integer**)| 'recent-percent 5'
 
