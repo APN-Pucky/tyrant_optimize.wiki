@@ -1,7 +1,7 @@
 ## Execution
 Flag | Info | Example
 ---|---|---
-threads| Specify the amount of threads for tuo | 'threads 1' or '-t 4'
+threads| Specify the amount of threads for tuo. Gets set to 1 when _iterations_<10 | 'threads 1' or '-t 4'
 seed| sets the seed to use (**default**=time,**integer**)| 'seed 1337'
 +hm| Use harmonic mean | '+hm'
 target| Limit winrate | 'target 98'
@@ -23,10 +23,26 @@ efpool| sets the amount of forts to use from efort (**default**=random,**integer
 ydom| specify your dominion | 'ydom "Alpha Bombard"' or 'yd "Krellus' Nexus"'
 edom| specify enemy dominion | 'edom "Alpha Bombard"' or 'ed "Krellus' Nexus"'
 
+## Operation
+Flag | Info | Example
+---|---|---
+sim | simulates _n_ games (**integer**)| 'sim 1000' 
+climb | optimizes deck with given iterations for simulating (**integer**)| 'climb 1000' 
+climbex | optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integet**)| 'climbex 10 1000' 
+climb_forts | simulates _n_ games (**integer**)| 'sim 1000' 
+reorder | simulates _n_ games (**integer**)| 'sim 1000' 
+anneal | simulates _n_ games (**integer**)| 'sim 1000' 
 
+## Climb Options
+
+Flag | Info | Example
+---|---|---
+iter-mul | sets the iteration multiplier (**default**=10, **integer**) | 'climb-opts:iter-mul 100' or 'climb-opts:iterations-multiplier 100' 
+open-the-deck | will optimize the deck to revealing the whole enemy deck | 'climb-opts:open-the-deck' or 'climb-opts:otd' 
 
 
 ## Order
+
 Flag | Info | Example
 ---|---|---
 random| play randomly (**default**)| 'random'
@@ -62,8 +78,6 @@ Flag | Info | Example
 freeze| keep the first _n_ cards in exact order | 'freeze 5' or '-F 3'
 -L| limit deck size between two values | '-L 3 7'
 vip| specify vip cards,when a vip card dies the game is considered as lost | 'vip " HyperSec Hunter, Ymir of the Void"'
-
-
 
 
 
