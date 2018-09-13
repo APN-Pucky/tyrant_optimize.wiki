@@ -9,19 +9,24 @@ ye| specify your effects | 'ye "Plasma Burst"'
 ee| specify enemy effects | 'ee "Progenitor Tech"'
 -o| specify path to inventory file | '-o="data\ownedcards2.txt"'
 -o-| don't use inventory file | '-o-'
-dom-| sim all dominions | 'dom-'
-dom+| sim dominions in inventory | 'dom+'
-dom-none| don't sim dominions | 'dom-none'
 -L| limit deck size between two values | '-L 3 7'
 target| limit winrate | 'target 98'
 fund| run fund sim with the specified amount of SP | 'fund 9999'
--c| keep commander | '-c'
 -F| keep the first _n_ cards in exact order | '-F 3'
 -t| specify the amount of threads for tuo | '-t 4'
 vip| specify vip cards | 'vip " HyperSec Hunter, Ymir of the Void"'
 +hm| use harmonic mean | '+hm'
 timeout| stop the sim after _n_ hours | 'timeout 0.5'
 -m| specify a faction for a mono deck sim | '-m xeno'
+
+## Card Selection
+
+Flag | Info | Example
+---|---|---
+keep-commander| keeps current commander | 'keep-commander' or '-c'
+dom-| sim all dominions | 'dom-'
+dom+| sim dominions in inventory | 'dom+'
+dom-none| don't sim dominions | 'dom-none'
 
 ## Optimization
 
@@ -31,7 +36,10 @@ win| goal is winning| 'win'
 defense| goal is winning| 'defense'
 raid| goal is maxing the raid score| 'raid'
 campaign| goal is maxing the amount of survived cards, also sets gamemode to surge| 'campaign'
-brawl| goal is maxing the brawl score, also sets gamemode to surge| 'campaign'
+brawl| goal is maxing the brawl score, also sets gamemode to surge| 'brawl'
+brawl-defense| goal is maxing the brawl score, also sets gamemode to fight| 'brawl-defense'
+gw| goal is maxing the gw score, also sets gamemode to surge| 'gw'
+gw-defense| goal is maxing the gw score, also sets gamemode to fight| 'gw-defense'
 pvp| equals 'win fight' | 'pvp'
 pvp-defense| equals 'defense surge' | 'pvp-defense'
 
