@@ -2,9 +2,9 @@
 
 Flag | Info | Example
 ---|---|---
-yf| specify your fortresses | 'yf "Phobos Station, Lightning Cannon"'
-ef| specify enemy fortresses | 'ef "Phobos Station, Corrosive Spore"'
--e| specify global effects | '-e "Devour"'
+effect| specify global effects | 'effect "Devour"' or '-e "Devour"'
+yeffect| specify your fortresses | 'yeffect "Phobos Station, Lightning Cannon"' or 'yf "Phobos Station"'
+eeffect| specify enemy fortresses | 'eeffect "Phobos Station, Lightning Cannon"' or 'ef "Phobos Station"'
 ye| specify your effects | 'ye "Plasma Burst"'
 ee| specify enemy effects | 'ee "Progenitor Tech"'
 -o| specify path to inventory file | '-o="data\ownedcards2.txt"'
@@ -12,7 +12,6 @@ ee| specify enemy effects | 'ee "Progenitor Tech"'
 -L| limit deck size between two values | '-L 3 7'
 target| limit winrate | 'target 98'
 fund| run fund sim with the specified amount of SP | 'fund 9999'
--F| keep the first _n_ cards in exact order | '-F 3'
 -t| specify the amount of threads for tuo | '-t 4'
 vip| specify vip cards | 'vip " HyperSec Hunter, Ymir of the Void"'
 +hm| use harmonic mean | '+hm'
@@ -35,11 +34,21 @@ prefered-skill| specify which skill should be used more often when testing for i
 prefered-factor| specify how heavily to prefer (**default**=3,**integer**)| 'prefered-factor 3'
 recent-percent| specify the percentage id-based border of recent cards (**default**=5,**integer**)| 'recent-percent 5'
 
+## Deck
+
+freeze| keep the first _n_ cards in exact order | 'freeze 5' or '-F 3'
+
 
 ## Optimization
 
+
+
+## Gamemode
+
 Flag | Info | Example
 ---|---|---
+fight| you play the first unit (**default**)| 'fight'
+surge| the enemy plays the first unit| 'surge' or '-s'
 win| goal is winning| 'win'
 defense| goal is winning or stalling| 'defense'
 raid| goal is maxing the raid score| 'raid'
@@ -50,13 +59,6 @@ gw| goal is maxing the gw score, also sets gamemode to surge| 'gw'
 gw-defense| goal is maxing the gw score, also sets gamemode to fight| 'gw-defense'
 pvp| equals 'win fight' | 'pvp'
 pvp-defense| equals 'defense surge' | 'pvp-defense'
-
-## Gamemode
-
-Flag | Info | Example
----|---|---
-fight| you play the first unit (**default**)| 'fight'
-surge| the enemy plays the first unit| 'surge' or '-s'
 
 ## Output
 
