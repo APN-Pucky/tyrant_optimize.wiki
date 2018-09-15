@@ -39,7 +39,7 @@ Flag | Info | Example
 random| Play randomly (**default**)| 'random'
 ordered| Play ordered, meaning always playing the furthest to the front card, from 3 card hand | 'ordered' or '-r' or 'enemy:ordered'
 exact-ordered| Play in exact order| 'exact-ordered' or 'enemy:exact-ordered'
-(flexible)[https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=7#posts-12648058]| Play flexible, meaning always playing the card with best random winrate at current state (estimated by 3 random sims with _flexible-iter_ iterations)| 'flexible' or 'enemy-flexible'
+[flexible](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=7#posts-12648058)| Play flexible, meaning always playing the card with best random winrate at current state (estimated by 3 random sims with _flexible-iter_ iterations)| 'flexible' or 'enemy-flexible'
 flexible-iter| Set the iteration number for flexible (**default**=20,**integer**)| 'flexible-iter 10'
 flexible-turn| flexible for first _n_ turns, then random (**default**=10,**integer**)| 'flexible-turn 5'
 
