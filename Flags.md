@@ -41,6 +41,7 @@ ordered| Play ordered, meaning always playing the furthest to the front card, fr
 exact-ordered| Play in exact order| 'exact-ordered' or 'enemy:exact-ordered'
 flexible| Play flexible, meaning always playing the card with best random winrate at current state (estimated by 3 random sims with _flexible-iter_ iterations)| 'flexible' or 'enemy-flexible'
 flexible-iter| Set the iteration number for flexible (**default**=20,**integer**)| 'flexible 10'
+flexible-turn| flexible for first _n_ turns, then random (**default**=10,**integer**)| 'flexible 10'
 
 
 ## Card Selection
