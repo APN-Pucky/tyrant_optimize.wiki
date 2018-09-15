@@ -1,4 +1,4 @@
-## Install on Max
+## Install on Mac
 
 ### Terminal:
 
