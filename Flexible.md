@@ -1,4 +1,6 @@
-### Flexible mode sims for each turn which of the options to play is the best and plays it.
+### Description:
+
+Flexible mode sims for each turn which of the options to play is the best and plays it.
 
 ### In detail:
 
