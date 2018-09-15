@@ -6,13 +6,13 @@ Every turn you have 3 (or less) cards to choose from to play.
 Flexible will simulate what happens when you play one of those 3 cards (remaining cards are played by random). [A simulation in the simulation]
 The card with the highest score/winrate gets played.
 
-### Pro:
+### Pros:
 
 More realistic simulation, due to dynamic order instead of a static/random order.
 Includes (multiple-)dynamic combos in playstyle.
 Simming enemies with flexible order represents a more realistic random defense vs a manual offense.
 
-### Con:
+### Cons:
 
 Long(er) sim time, because every simulation iteration takes ~10*flexible-iter--times simulations. (=> Maybe better as finalization after ordered climb)
 
