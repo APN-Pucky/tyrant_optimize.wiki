@@ -8,9 +8,9 @@ The card with the highest score/winrate gets played.
 
 ### Pro:
 
-    More realistic simulation, due to dynamic order instead of a static/random order.
-    Includes (multiple-)dynamic combos in playstyle.
-    Simming enemies with flexible order represents a more realistic random defense vs a manual offense.
+More realistic simulation, due to dynamic order instead of a static/random order.
+Includes (multiple-)dynamic combos in playstyle.
+Simming enemies with flexible order represents a more realistic random defense vs a manual offense.
 
 ### Con:
 
