@@ -14,7 +14,7 @@ Simming enemies with flexible order represents a more realistic random defense v
 
 ### Con:
 
-    Long(er) sim time, because every simulation iteration takes ~10*flexible-iter--times simulations. (=> Maybe better as finalization after ordered climb)
+Long(er) sim time, because every simulation iteration takes ~10*flexible-iter--times simulations. (=> Maybe better as finalization after ordered climb)
 
 ### Options:
 
@@ -25,7 +25,6 @@ Simming enemies with flexible order represents a more realistic random defense v
 
 ### Notes:
 
-    The output is not ordered, that means you need to figure out how to play this deck yourself.
-    Before simming vs a gauntlet, better get a feeling for it vs a single deck.
-    Values for normal iteration and (default-)flexible-iter are not optimized (yet), just test and see how tuo
-    responds.
+The output is not ordered, that means you need to figure out how to play this deck yourself.
+Before simming vs a gauntlet, better get a feeling for it vs a single deck.
+Values for normal iteration and (default-)flexible-iter are not optimized (yet), just test and see how tuo responds.
