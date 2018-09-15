@@ -18,10 +18,10 @@ The card with the highest score/winrate gets played.
 
 ### Options:
 
-* **flexible**: instead of ordered/random-order
-* enemy:flexible: instead of ordered/random-order
-* flexible-iter X: sets the number of iterations to X for the simulation which card should be played (default=20)
-* flexible-turn: flexible for first N turns, then random (default=10,integer) 	'flexible-turn 5'
+* **flexible:** instead of ordered/random-order
+* **enemy:flexible:** instead of ordered/random-order
+* **flexible-iter X:** sets the number of iterations to X for the simulation which card should be played (default=20)
+* **flexible-turn:** flexible for first N turns, then random (default=10,integer) 	'flexible-turn 5'
 
 ### Notes:
 
