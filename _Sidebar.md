@@ -1,9 +1,9 @@
 [Home](https://github.com/APN-Pucky/tyrant_optimize/wiki)
 
+[History](https://github.com/APN-Pucky/tyrant_optimize/wiki/History)
+
 [Flags](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flags)
 * [Flexible](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flexible)
-
-[History](https://github.com/APN-Pucky/tyrant_optimize/wiki/History)
 
 Install:
 * [Linux](https://github.com/APN-Pucky/tyrant_optimize/wiki/Linux)
