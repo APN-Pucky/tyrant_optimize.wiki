@@ -106,6 +106,7 @@ cl | Sets the confidence level. This is used in 'climb' to stop simulations earl
 
 Flag | Info | Example
 ---|---|---
+[+vc](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-8?page=12#posts-12991390) | print values of cards in the deck | '+vc'
 +so| shorter tuo score output| '+so'
 +uc| print an extra list of upgraded cards at the end| '+uc'
 +ci| prints ci| '+ci'
