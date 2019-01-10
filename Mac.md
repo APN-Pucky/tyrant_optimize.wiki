@@ -17,4 +17,4 @@ In order to get a new updated version you can use:
 
 1.   cd tyrant_optimize
 2.   "git pull"
-3.   "make rebuild -f Makefile.osx"
+3.   "make rebuild -f make/Makefile.osx" or "make rebuild"
