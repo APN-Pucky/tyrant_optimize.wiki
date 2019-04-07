@@ -51,7 +51,7 @@ Flag | Info | Example
 -o=| specify path to inventory file | '-o="data\ownedcards2.txt"'
 -o| equals '-o=data/ownedcards.txt'| '-o'
 -o-| don't use inventory file | '-o-'
- ! | Use it before the name of the card to force it to be used.| !Auger Bore
+ ! | In decks, use it before the name of the card to force it to be used.| !Auger Bore
 fund| run fund sim with the specified amount of SP | 'fund 9999'
 keep-commander| keeps current commander | 'keep-commander' or '-c'
 dom-maxed| sim all maxed dominions | 'dom-maxed' or 'dominion-' or 'dom-'
