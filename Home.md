@@ -99,6 +99,7 @@ Be sure to check the version of their release.
 
 ### Great TUO Guides
 japaneseman: https://newhope777.wordpress.com/2015/08/03/how-to-use-tuo/
+
 lucasbc92: https://docs.google.com/document/d/1n0lncyqaqBv7hRS4R8Nsx5_SZ_0gXH9WyjBgyKPzwyo
 
 
