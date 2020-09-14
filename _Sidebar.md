@@ -7,10 +7,12 @@
 * [Genetic](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.62.0-genetic-algorithm)
 * [Simulated Annealing](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.58.0-Simulated-Annealing)
 * [Climb](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.58.0-Simulated-Annealing)
+* [Climb_forts](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.61.0-climb_forts)
 
 **Modes:**
 * [Flexible](https://github.com/APN-Pucky/tyrant_optimize/wiki/v%3F.%3F.%3F-Flexible-mode)
 * [Evaluate](https://github.com/APN-Pucky/tyrant_optimize/wiki/v3.3.0-Evaluate-mode)
+
 
 **Flags:**
 * [All](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flags)
