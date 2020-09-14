@@ -9,23 +9,41 @@ paypal: apnpucky@gmail.com (if you want to support this project)
 ###### Changelog:
 https://github.com/APN-Pucky/tyrant_optimize/commits/merged
 **[v2.58.17]:**    Support Skill Hunt
+
 **[v2.58.16]:**    Support BGE Devotion
+
 **[v2.58.15]:**    Fix allegiance summon bug
+
 **[v2.58.14]:**    Fixed structure absorption reset bug
+
 **[v2.58.10]:**    Dominion options renamed
+
 **[v2.58.09]:**    Fixed summoned structure delay reduction bug
+
 **[v2.58.07]:**    Support Bravery Skill
+
 **[v2.58.04]:**    Support Mono sim
+
 **[v2.58.01]:**    Support BGE Unity
+
 **[v2.58.00]:**    Simulated Annealing
+
 **[v2.57.05]:**    Absorb Skill Hotfix
+
 **[v2.57.02]:**    Fixed Swipe/Drain Enfeeble/Protect Source Bug
+
 **[v2.57.00]:**    Absorb Skill    
+
 **[v2.56.00]:**    New Dominion System and Subdue Bug fix
+
 **[v2.55.01]:**     War Score Calculations VS Core
+
 **[v2.55.00]:**     Support BGE Iron-Will
+
 **[v2.54.10]:**     Fixed On-Attacked target when no damage is dealt
+
 **[v2.54.09]:**      Summon on trigger bug for rush and structures
+
 **[v2.54.08]:**      Fixed multiple summons on trigger bug
 
 ##### Important Changes:
