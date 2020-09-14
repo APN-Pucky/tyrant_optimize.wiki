@@ -1,1 +1,1 @@
-Tyrant Unleashed Optimizer v. 2.61.1
+Tyrant Unleashed Optimizer v4.2.5
