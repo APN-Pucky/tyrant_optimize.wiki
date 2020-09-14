@@ -3,13 +3,14 @@
 **[History](https://github.com/APN-Pucky/tyrant_optimize/wiki/History)**
 
 **Algorithms:**
-* [Beam]()
-* [Genetic]()
-* [Simulated Annealing]()
-* [Climb]()
+* [Beam](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.64.0-beam-algorithm)
+* [Genetic](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.62.0-genetic-algorithm)
+* [Simulated Annealing](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.58.0-Simulated-Annealing)
+* [Climb](https://github.com/APN-Pucky/tyrant_optimize/wiki/v2.58.0-Simulated-Annealing)
 
 **Modes:**
-* [Flexible]()
+* [Flexible](https://github.com/APN-Pucky/tyrant_optimize/wiki/v%3F.%3F.%3F-Flexible-mode)
+* [Evaluate](https://github.com/APN-Pucky/tyrant_optimize/wiki/v3.3.0-Evaluate-mode)
 
 **Flags:**
 * [All](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flags)
