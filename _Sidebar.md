@@ -12,8 +12,8 @@
 **Modes:**
 * [Flexible](https://github.com/APN-Pucky/tyrant_optimize/wiki/v%3F.%3F.%3F-Flexible-mode)
 * [Evaluate](https://github.com/APN-Pucky/tyrant_optimize/wiki/v3.3.0-Evaluate-mode)
-* [Random]
-* [Ordered]
+* Random
+* Ordered
 
 
 **Flags:**
