@@ -1,13 +1,16 @@
 **[Home](https://github.com/APN-Pucky/tyrant_optimize/wiki)**
 
 **[History](https://github.com/APN-Pucky/tyrant_optimize/wiki/History)**
+
 **Algorithms:**
 * [Beam]()
 * [Genetic]()
 * [Simulated Annealing]()
 * [Climb]()
+
 **Modes:**
 * [Flexible]()
+
 **Flags:**
 * [All](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flags)
 * [Flexible](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flexible)
