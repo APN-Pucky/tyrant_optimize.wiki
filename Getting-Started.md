@@ -1,4 +1,4 @@
-
+From [Demonurg](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v4-2-5?page=11#posts-12965930)
 *    Go to https://github.com/APN-Pucky/tyrant_optimize/releases/.
 *    Download the latest version (currently it is tuo.v2.61.4_32+64_bit.zip).
 *    Unpack it to whereever you want.
