@@ -23,11 +23,7 @@ climb | Optimizes deck by changing the deck based on ownedcards and funds with g
 climbex | Optimizes deck with given iterations for simulating. The first number are the initial iterations and gets multiplied with _iter-mul_ until it reaches the second number. (**integer**,**integer**)| 'climbex 10 1000' 
 [climb_forts](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=10#posts-12845109) | Optimizes forts with given iterations. Checks every combination of _yfpool_ fortresses from _yfort_ to estimate the best fortresses. (**integer**)| 'climb_forts 1000' 
 [anneal](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=3#posts-11761212) | Takes three parameters iterations, initial temperature and exponetial decrease of temperature. The temperature defines the probability for accepting a worse deck, with lower temperature only better decks are accepted. (**integer**,**integer**,**float**) {[more](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=4#posts-11766886)}| 'anneal 1000 100 0.001' 
-[genetic](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=12#posts-13064652) | This algorithm optimizes the deck based on a pool of seed decks ('pool').
-The general procedure is:
-mixing the cards of two decks ('crossover')
-and/or
-and changing a single card randomly ('mutation') (sort of like anneal) | ./tuo gauntlet1 gauntlet2 genetic 100 surge
+[genetic](https://www.kongregate.com/forums/2468-general/topics/920187-tuo-v2-61-1?page=12#posts-13064652) | This algorithm optimizes the deck based on a pool of seed decks ('pool'). The general procedure is: mixing the cards of two decks ('crossover') and/or and changing a single card randomly ('mutation') (sort of like anneal) | ./tuo gauntlet1 gauntlet2 genetic 100 surge
 
 ## Climb Options
 
