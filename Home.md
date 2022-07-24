@@ -8,6 +8,7 @@ paypal: apnpucky@gmail.com (if you want to support this project)
  
 ###### Changelog:
 https://github.com/APN-Pucky/tyrant_optimize/commits/merged
+
 **[v2.58.17]:**    Support Skill Hunt
 
 **[v2.58.16]:**    Support BGE Devotion
