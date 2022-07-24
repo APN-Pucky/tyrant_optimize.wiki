@@ -113,6 +113,7 @@ https://github.com/APN-Pucky/tyrant_optimize/blob/merged/README.md
 #### Mac:
 https://github.com/APN-Pucky/tyrant_optimize/wiki/Mac
 > *Originally posted by **[DR_F3LL](/forums/2468/topics/939321?page=1#11717613)**:*
+>
 > Terminal:
 > 1. "xcode-select --install"
 > 2. "brew install boost"
