@@ -19,6 +19,7 @@
 **Flags:**
 * [All](https://github.com/APN-Pucky/tyrant_optimize/wiki/Flags)
 * [Parameter Files](https://github.com/APN-Pucky/tyrant_optimize/wiki/v4.0.0-parameter-files)
+* [Database](https://github.com/APN-Pucky/tyrant_optimize/wiki/v5.0.0-database)
 
 **Building:**
 * [Linux](https://github.com/APN-Pucky/tyrant_optimize/wiki/Linux)
