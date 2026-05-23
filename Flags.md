@@ -29,8 +29,14 @@ climbex | Optimizes deck with given iterations for simulating. The first number 
 
 Flag | Info | Example
 ---|---|---
-iter-mul | Sets the iteration multiplier (**default**=10, **integer**) | 'climb-opts:iter-mul 100' or 'climb-opts:iterations-multiplier 100' 
-open-the-deck | Will optimize the deck to revealing the whole enemy deck | 'climb-opts:open-the-deck' or 'climb-opts:otd' 
+iter-mul | Sets the iteration multiplier (**default**=10, **integer**) | `climb-opts:iter-mul 100` or `climb-opts:iterations-multiplier 100` 
+open-the-deck | Will optimize the deck to revealing the whole enemy deck | `climb-opts:open-the-deck` or `climb-opts:otd` 
+endgame-commander | Similar to `endgame` but applies to commanders. Sets the fusion levels of a commander to be considered |  `climb-opts:endgame-commander 2` or `climb-opts:egc 2` or `climb-opts:min-commander-fusion-level 2` 
+use-all-commander-levels | Use also non maxed commanders | `climb-opts:use-all-commander-levels`
+use-all-card-levels | Use also non maxed commanders | `climb-opts:use-all-card-levels`
+recent-boost | Try newer cards first in climbing | `climb-opts:recent-boost`
+recent-boost-times | Define how much more likely recent cards are considered | `climb-opts:recent-boost-times 2`
+recent-boost-percent | Define the fraction of cards considered as 'recent' | `climb-opts:recent-boost-percent 100`
 
 
 ## Order
